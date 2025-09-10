@@ -85,4 +85,4 @@ Este proyecto es parte de un curso académico y está destinado a fines educativ
 
 ---
 
-**Última actualización**: Diciembre 2024
+**Última actualización**: Septiembre 2025
