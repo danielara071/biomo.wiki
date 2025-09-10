@@ -37,4 +37,4 @@ Una aplicación integral para la recolección de datos biológicos en campo, dis
 
 ---
 
-*Última actualización: Diciembre 2024*
+*Última actualización: Septiembre 2025*
